@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>VetCare - Pet Management</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    
+    <!-- Google Fonts & Material Symbols -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- GSAP Animations CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- Tailwind Configuration (Previous Dark Palette Integration) -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "background": "#0c0e14",
+              "on-background": "#f5f7fa",
+              "surface": "#11141d",
+              "on-surface": "#f5f7fa",
+              "on-surface-variant": "#9aa2b1",
+              "primary": "#8f5ee5",
+              "primary-container": "#7d44e0",
+              "on-primary": "#ffffff",
+              "outline-variant": "#282e3d",
+              "surface-container-lowest": "#11141d",
+              "surface-container-low": "#171a26",
+              "surface-container": "#171a26",
+              "surface-container-high": "#1d2232",
+              "surface-container-highest": "#282e3d",
+              "secondary-container": "rgba(27, 196, 117, 0.15)",
+              "on-secondary-container": "#1bc475",
+              "secondary": "#1bc475",
+              "error": "#eb3c56",
+              "error-container": "rgba(235, 60, 86, 0.15)",
+              "on-error-container": "#eb3c56",
+              "tertiary": "#f39227",
+              "tertiary-fixed": "rgba(243, 146, 39, 0.15)",
+              "on-tertiary-fixed": "#f39227"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "base": "8px",
+              "sm": "8px",
+              "xs": "4px",
+              "lg": "24px",
+              "gutter": "24px",
+              "xl": "32px",
+              "md": "16px",
+              "container-margin": "40px"
+            },
+            "fontFamily": {
+              "headline-sm": ["Inter"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "display-lg": ["Inter"],
+              "label-md": ["Inter"],
+              "headline-md": ["Inter"],
+              "headline-lg": ["Inter"],
+              "body-sm": ["Inter"],
+              "label-sm": ["Inter"]
+            },
+            "fontSize": {
+              "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+              "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+              "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+              "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+              "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+              "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+              "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .material-symbols-fill {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+    <app-root></app-root>
+  </body>
+</html>
